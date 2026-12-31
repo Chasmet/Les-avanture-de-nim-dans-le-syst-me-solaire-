@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:07,333
+Nim : Kovi ! Tu as vu toutes ces étoiles ?
+
+2
+00:00:07,333 --> 00:00:14,667
+Kovi : Et si on visitait notre système solaire ? Monte à bord de l'observatoire !
+
+3
+00:00:14,667 --> 00:00:22,000
+Nim : En route ! Il y a huit planètes à découvrir.
+
+4
+00:00:22,000 --> 00:00:30,000
+Kovi : Tout commence ici. Le Soleil est une étoile : une immense boule de plasma très chaud.
+
+5
+00:00:30,000 --> 00:00:38,000
+Nim : La lumière et la chaleur qu'il nous envoie rendent la vie possible sur Terre.
+
+6
+00:00:38,000 --> 00:00:46,000
+Kovi : Toutes les planètes tournent autour de lui, maintenues par la gravité.
+
+7
+00:00:46,000 --> 00:00:53,667
+Nim : Regarde ces cratères ! Mercure ressemble un peu à notre Lune.
+
+8
+00:00:53,667 --> 00:01:01,333
+Kovi : C'est la plus petite planète. Elle fait le tour du Soleil en seulement 88 jours terrestres.
+
+9
+00:01:01,333 --> 00:01:09,000
+Nim : Ses journées peuvent être brûlantes et ses nuits glaciales !
+
+10
+00:01:09,000 --> 00:01:16,667
+Kovi : Vénus est presque aussi grande que la Terre, mais son atmosphère est très épaisse.
+
+11
+00:01:16,667 --> 00:01:24,333
+Nim : Elle emprisonne la chaleur : c'est la planète la plus chaude du système solaire !
+
+12
+00:01:24,333 --> 00:01:32,000
+Kovi : Ses nuages cachent une surface rocheuse et volcanique.
+
+13
+00:01:32,000 --> 00:01:42,333
+Nim : La Terre ! Le bleu des océans, les continents et les nuages… c'est magnifique.
+
+14
+00:01:42,333 --> 00:01:52,667
+Kovi : C'est la seule planète où nous savons que la vie existe. Elle possède de l'eau liquide à sa surface.
+
+15
+00:01:52,667 --> 00:02:03,000
+Nim : Et voici la Lune. Elle tourne autour de la Terre et contribue aux marées.
+
+16
+00:02:03,000 --> 00:02:11,000
+Nim : Pourquoi Mars est-elle rouge ?
+
+17
+00:02:11,000 --> 00:02:19,000
+Kovi : C'est la poussière riche en oxydes de fer, comme de la rouille. Mars est froide et désertique.
+
+18
+00:02:19,000 --> 00:02:27,000
+Nim : Des robots explorent déjà ses vallées, ses cratères et ses immenses volcans.
+
+19
+00:02:27,000 --> 00:02:33,667
+Kovi : Entre Mars et Jupiter, des millions de petits objets rocheux orbitent autour du Soleil.
+
+20
+00:02:33,667 --> 00:02:40,333
+Nim : Il y a beaucoup d'espace entre eux !
+
+21
+00:02:40,333 --> 00:02:47,000
+Kovi : Ces fragments nous renseignent sur la formation du système solaire.
+
+22
+00:02:47,000 --> 00:02:55,667
+Nim : Waouh ! Jupiter est gigantesque !
+
+23
+00:02:55,667 --> 00:03:04,333
+Kovi : C'est la plus grande planète. Elle est surtout composée d'hydrogène et d'hélium.
+
+24
+00:03:04,333 --> 00:03:13,000
+Nim : Sa Grande Tache rouge est une tempête géante. Et ses lunes sont fascinantes !
+
+25
+00:03:13,000 --> 00:03:22,000
+Kovi : Bienvenue près de Saturne, la deuxième plus grande planète.
+
+26
+00:03:22,000 --> 00:03:31,000
+Nim : Ses anneaux brillent ! Ils sont faits d'innombrables morceaux de glace et de roche.
+
+27
+00:03:31,000 --> 00:03:40,000
+Kovi : Certains de ses satellites, comme Titan et Encelade, intéressent beaucoup les scientifiques.
+
+28
+00:03:40,000 --> 00:03:47,667
+Nim : On dirait une bille turquoise couchée sur le côté.
+
+29
+00:03:47,667 --> 00:03:55,333
+Kovi : Uranus est une géante de glace. Son axe est très incliné : elle tourne presque couchée.
+
+30
+00:03:55,333 --> 00:04:03,000
+Nim : Il lui faut environ 84 années terrestres pour faire un tour du Soleil.
+
+31
+00:04:03,000 --> 00:04:11,000
+Kovi : Neptune est la planète la plus éloignée du Soleil.
+
+32
+00:04:11,000 --> 00:04:19,000
+Nim : Même si elle reçoit très peu de lumière, son atmosphère connaît de violentes tempêtes.
+
+33
+00:04:19,000 --> 00:04:27,000
+Kovi : Elle met environ 165 ans à faire le tour du Soleil.
+
+34
+00:04:27,000 --> 00:04:33,667
+Nim : Et Pluton ?
+
+35
+00:04:33,667 --> 00:04:40,333
+Kovi : Pluton est une planète naine, dans une région riche en petits corps glacés.
+
+36
+00:04:40,333 --> 00:04:47,000
+Nim : Il reste encore tant de choses à explorer !
+
+37
+00:04:47,000 --> 00:04:54,333
+Kovi : Huit planètes, une étoile, et une multitude de lunes et de petits mondes.
+
+38
+00:04:54,333 --> 00:05:01,667
+Nim : La Terre est notre maison. Prenons-en soin et continuons à rêver !
+
+39
+00:05:01,667 --> 00:05:09,000
+Kovi : À bientôt pour une nouvelle aventure !

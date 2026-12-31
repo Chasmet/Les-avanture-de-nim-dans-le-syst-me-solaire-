@@ -1,0 +1,6 @@
+.godot/
+*.avi
+*.mp4
+*.log
+render/
+qa_*.png
