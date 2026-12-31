@@ -1,6 +1,6 @@
 config_version=5
 [application]
-config/name="Les aventures de Nim dans le système solaire"
+config/name="Les aventures de Nim - Le phare des étoiles"
 run/main_scene="res://film/film.tscn"
 [display]
 window/size/viewport_width=1280
@@ -11,7 +11,6 @@ window/stretch/mode="canvas_items"
 [rendering]
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-textures/default_filters/use_nearest_mipmap_filter=false
-environment/defaults/default_clear_color=Color(0.005,0.008,0.025,1)
+environment/defaults/default_clear_color=Color(0.007,0.013,0.035,1)
 [editor]
 movie_writer/fps=24

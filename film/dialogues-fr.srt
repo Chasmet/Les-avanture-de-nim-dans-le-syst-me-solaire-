@@ -1,155 +1,180 @@
 1
-00:00:00,000 --> 00:00:07,333
-Nim : Kovi ! Tu as vu toutes ces étoiles ?
+00:00:02,000 --> 00:00:07,000
+Nim : Kovi ! Réveille-toi ! Le phare de Wagora s'est éteint !
 
 2
-00:00:07,333 --> 00:00:14,667
-Kovi : Et si on visitait notre système solaire ? Monte à bord de l'observatoire !
+00:00:08,000 --> 00:00:13,000
+Kovi : Quoi ? Sans lui, les voyageurs ne retrouveront plus notre monde.
 
 3
-00:00:14,667 --> 00:00:22,000
-Nim : En route ! Il y a huit planètes à découvrir.
+00:00:14,000 --> 00:00:19,000
+Nim : Je capte un signal au-delà du ciel. Vite, au vaisseau !
 
 4
-00:00:22,000 --> 00:00:30,000
-Kovi : Tout commence ici. Le Soleil est une étoile : une immense boule de plasma très chaud.
+00:00:20,500 --> 00:00:26,000
+Kovi : Accroche-toi, Nim ! Moteurs allumés… on décolle !
 
 5
-00:00:30,000 --> 00:00:38,000
-Nim : La lumière et la chaleur qu'il nous envoie rendent la vie possible sur Terre.
+00:00:29,000 --> 00:00:35,000
+Nim : Wouhou ! On quitte Wagora ! Regarde comme les étoiles sont belles !
 
 6
-00:00:38,000 --> 00:00:46,000
-Kovi : Toutes les planètes tournent autour de lui, maintenues par la gravité.
+00:00:41,000 --> 00:00:47,000
+Nim : Un soleil géant ! C'est lui qui éclaire toutes les planètes ?
 
 7
-00:00:46,000 --> 00:00:53,667
-Nim : Regarde ces cratères ! Mercure ressemble un peu à notre Lune.
+00:00:48,000 --> 00:00:54,000
+Kovi : Exactement. C'est notre étoile. Mais sa chaleur peut être dangereuse !
 
 8
-00:00:53,667 --> 00:01:01,333
-Kovi : C'est la plus petite planète. Elle fait le tour du Soleil en seulement 88 jours terrestres.
+00:00:55,000 --> 00:01:00,000
+Nim : Attention ! Le bouclier chauffe ! Tourne à droite !
 
 9
-00:01:01,333 --> 00:01:09,000
-Nim : Ses journées peuvent être brûlantes et ses nuits glaciales !
+00:01:02,000 --> 00:01:08,000
+Kovi : Mercure ! La plus petite planète, et la plus proche du Soleil.
 
 10
-00:01:09,000 --> 00:01:16,667
-Kovi : Vénus est presque aussi grande que la Terre, mais son atmosphère est très épaisse.
+00:01:09,000 --> 00:01:14,000
+Nim : Quelle surface pleine de cratères ! Je lance le scanner.
 
 11
-00:01:16,667 --> 00:01:24,333
-Nim : Elle emprisonne la chaleur : c'est la planète la plus chaude du système solaire !
+00:01:15,000 --> 00:01:19,000
+Kovi : Pas de signal ici. On continue !
 
 12
-00:01:24,333 --> 00:01:32,000
-Kovi : Ses nuages cachent une surface rocheuse et volcanique.
+00:01:21,000 --> 00:01:27,000
+Nim : Oh là là ! Ces nuages sont si épais qu'on ne voit plus rien !
 
 13
-00:01:32,000 --> 00:01:42,333
-Nim : La Terre ! Le bleu des océans, les continents et les nuages… c'est magnifique.
+00:01:28,000 --> 00:01:34,000
+Kovi : Vénus est la plus chaude des planètes. Restons au-dessus de ses nuages.
 
 14
-00:01:42,333 --> 00:01:52,667
-Kovi : C'est la seule planète où nous savons que la vie existe. Elle possède de l'eau liquide à sa surface.
+00:01:35,000 --> 00:01:38,000
+Nim : Compris, capitaine !
 
 15
-00:01:52,667 --> 00:02:03,000
-Nim : Et voici la Lune. Elle tourne autour de la Terre et contribue aux marées.
+00:01:40,000 --> 00:01:46,000
+Nim : Regarde, Kovi ! La planète bleue ! Elle ressemble à notre maison.
 
 16
-00:02:03,000 --> 00:02:11,000
-Nim : Pourquoi Mars est-elle rouge ?
+00:01:47,000 --> 00:01:54,000
+Kovi : C'est la Terre, notre seule planète connue à abriter la vie.
 
 17
-00:02:11,000 --> 00:02:19,000
-Kovi : C'est la poussière riche en oxydes de fer, comme de la rouille. Mars est froide et désertique.
+00:01:55,000 --> 00:02:00,000
+Nim : Et sur la Lune, je peux bondir encore plus haut !
 
 18
-00:02:19,000 --> 00:02:27,000
-Nim : Des robots explorent déjà ses vallées, ses cratères et ses immenses volcans.
+00:02:01,000 --> 00:02:05,000
+Kovi : Ha ha ! Doucement, jeune explorateur !
 
 19
-00:02:27,000 --> 00:02:33,667
-Kovi : Entre Mars et Jupiter, des millions de petits objets rocheux orbitent autour du Soleil.
+00:02:07,000 --> 00:02:13,000
+Kovi : Bienvenue sur Mars. Ses roches riches en fer lui donnent cette couleur rouge.
 
 20
-00:02:33,667 --> 00:02:40,333
-Nim : Il y a beaucoup d'espace entre eux !
+00:02:14,000 --> 00:02:20,000
+Nim : Je détecte une trace ! Suis-moi jusqu'au sommet !
 
 21
-00:02:40,333 --> 00:02:47,000
-Kovi : Ces fragments nous renseignent sur la formation du système solaire.
+00:02:21,000 --> 00:02:27,000
+Kovi : Attention à la poussière ! Je récupère les données… c'est bon !
 
 22
-00:02:47,000 --> 00:02:55,667
-Nim : Waouh ! Jupiter est gigantesque !
+00:02:28,000 --> 00:02:30,500
+Nim : En route !
 
 23
-00:02:55,667 --> 00:03:04,333
-Kovi : C'est la plus grande planète. Elle est surtout composée d'hydrogène et d'hélium.
+00:02:32,000 --> 00:02:38,000
+Nim : Kovi ! Le capteur clignote ! Il y a des astéroïdes partout !
 
 24
-00:03:04,333 --> 00:03:13,000
-Nim : Sa Grande Tache rouge est une tempête géante. Et ses lunes sont fascinantes !
+00:02:39,000 --> 00:02:45,000
+Kovi : On est entre Mars et Jupiter. Reste bien accroché, je pilote !
 
 25
-00:03:13,000 --> 00:03:22,000
-Kovi : Bienvenue près de Saturne, la deuxième plus grande planète.
+00:02:46,000 --> 00:02:52,000
+Nim : À gauche ! Là ! Ouf… le signal est revenu !
 
 26
-00:03:22,000 --> 00:03:31,000
-Nim : Ses anneaux brillent ! Ils sont faits d'innombrables morceaux de glace et de roche.
+00:02:53,000 --> 00:02:57,000
+Kovi : Bien joué, partenaire !
 
 27
-00:03:31,000 --> 00:03:40,000
-Kovi : Certains de ses satellites, comme Titan et Encelade, intéressent beaucoup les scientifiques.
+00:02:59,000 --> 00:03:05,000
+Nim : Jupiter est gigantesque ! Et cette tache rouge, c'est quoi ?
 
 28
-00:03:40,000 --> 00:03:47,667
-Nim : On dirait une bille turquoise couchée sur le côté.
+00:03:06,000 --> 00:03:13,000
+Kovi : Une tempête immense. Jupiter est la plus grande planète du système solaire.
 
 29
-00:03:47,667 --> 00:03:55,333
-Kovi : Uranus est une géante de glace. Son axe est très incliné : elle tourne presque couchée.
+00:03:14,000 --> 00:03:19,000
+Nim : Utilisons sa gravité pour accélérer !
 
 30
-00:03:55,333 --> 00:04:03,000
-Nim : Il lui faut environ 84 années terrestres pour faire un tour du Soleil.
+00:03:21,000 --> 00:03:27,000
+Kovi : Saturne ! Ses anneaux sont faits de glace et de petits morceaux de roche.
 
 31
-00:04:03,000 --> 00:04:11,000
-Kovi : Neptune est la planète la plus éloignée du Soleil.
+00:03:28,000 --> 00:03:34,000
+Nim : On dirait un océan de cristaux ! Attention à celui-là !
 
 32
-00:04:11,000 --> 00:04:19,000
-Nim : Même si elle reçoit très peu de lumière, son atmosphère connaît de violentes tempêtes.
+00:03:35,000 --> 00:03:40,000
+Kovi : J'évite le bloc. Prêt pour la suite ?
 
 33
-00:04:19,000 --> 00:04:27,000
-Kovi : Elle met environ 165 ans à faire le tour du Soleil.
+00:03:42,000 --> 00:03:48,000
+Nim : Elle est couchée sur le côté, cette planète !
 
 34
-00:04:27,000 --> 00:04:33,667
-Nim : Et Pluton ?
+00:03:49,000 --> 00:03:55,000
+Kovi : Oui, Uranus tourne presque couchée. C'est une géante de glace.
 
 35
-00:04:33,667 --> 00:04:40,333
-Kovi : Pluton est une planète naine, dans une région riche en petits corps glacés.
+00:03:56,000 --> 00:04:00,000
+Nim : Et le signal devient plus fort !
 
 36
-00:04:40,333 --> 00:04:47,000
-Nim : Il reste encore tant de choses à explorer !
+00:04:02,000 --> 00:04:08,000
+Kovi : Neptune, la dernière des huit planètes. Ses vents sont très puissants.
 
 37
-00:04:47,000 --> 00:04:54,333
-Kovi : Huit planètes, une étoile, et une multitude de lunes et de petits mondes.
+00:04:09,000 --> 00:04:15,000
+Nim : Voilà ! Un écho derrière la planète ! Je le suis !
 
 38
-00:04:54,333 --> 00:05:01,667
-Nim : La Terre est notre maison. Prenons-en soin et continuons à rêver !
+00:04:16,000 --> 00:04:19,000
+Kovi : Je te couvre !
 
 39
-00:05:01,667 --> 00:05:09,000
-Kovi : À bientôt pour une nouvelle aventure !
+00:04:21,000 --> 00:04:27,000
+Nim : Pluton ! Une petite planète naine, perdue parmi les mondes gelés.
+
+40
+00:04:28,000 --> 00:04:34,000
+Kovi : Et voici notre balise ! Elle a dérivé jusqu'ici. Approche doucement.
+
+41
+00:04:35,000 --> 00:04:40,000
+Nim : Je l'ai ! On peut enfin rallumer le phare de Wagora !
+
+42
+00:04:42,000 --> 00:04:48,000
+Kovi : Mission accomplie ! Nous avons découvert les huit planètes, et retrouvé notre balise.
+
+43
+00:04:49,000 --> 00:04:55,000
+Nim : Le phare brille de nouveau ! Quelle aventure, Kovi !
+
+44
+00:04:56,000 --> 00:05:02,000
+Kovi : L'univers est immense, et chaque voyage nous apprend quelque chose.
+
+45
+00:05:02,500 --> 00:05:05,600
+Nim : À bientôt, les explorateurs !
+
