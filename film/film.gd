@@ -64,7 +64,7 @@ func _ready() -> void:
 	if ResourceLoader.exists("res://assets/score.ogg"):
 		audio_player = AudioStreamPlayer.new()
 		audio_player.stream = load("res://assets/score.ogg")
-		audio_player.volume_db = -4
+		audio_player.volume_db = 8
 		add_child(audio_player)
 		if not test_mode and start_at==0 and duration==TOTAL:
 			audio_player.play()
